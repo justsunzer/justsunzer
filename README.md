@@ -5,7 +5,7 @@
 ## Projects
 :heavy_check_mark: Completed projects: -\
 :x: Discarded projects: MineClient Archive (GitHub Pages, Minecraft Hacked Client Archives)\
-:warning: In process: ZEROTRACE - Powerful Free & Premium Discord Multitool (Python, Developers: Sunzer, DarkAI)\
+:warning: In process: ZEROTRACE - Powerful Free & Premium Discord Multitool (Python, Developers: Sunzer, DarkAI)
 
 ## Other links
 [FakeCrime](https://fakecrime.bio/sunzer) | [LolzTeam](https://lolz.live/sunzer) | Own Discord Server (Soon) | ZeroTrace Discord Server (Soon)
