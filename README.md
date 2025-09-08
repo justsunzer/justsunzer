@@ -8,6 +8,6 @@
 :warning: In process: ZEROTRACE - Powerful Free & Premium Discord Multitool (Python, Developers: Sunzer, DarkAI)
 
 ## Other links
-[FakeCrime](https://fakecrime.bio/sunzer) | [LolzTeam](https://lolz.live/sunzer) | Own Discord Server (Soon) | ZeroTrace Discord Server (Soon)
+[FakeCrime](https://fakecrime.bio/sunzer) | [LolzTeam](https://lolz.live/sunzer) | [BlastHack](https://www.blast.hk/members/449998/) | Own Discord Server (Soon) | ZeroTrace Discord Server (Soon)
 
 <sub> ohwow i made a winlocker im a mr robot fsociety helloworld("print") </sub>
