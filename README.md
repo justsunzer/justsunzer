@@ -1,16 +1,13 @@
-## Hi there 👋
+# Sunzer Dmytrievskiy | Санзер Дмитриевский
 
-<!--
-**justsunzer/justsunzer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> :coffee: Vibe-coding enjoyer, [FunPay Seller](https://funpay.com/users/10111061/), DDLC Fan, or just Sunzer.
 
-Here are some ideas to get you started:
+## Projects
+:heavy_check_mark: Completed projects: -\
+:x: Discarded projects: MineClient Archive (GitHub Pages, Minecraft Hacked Client Archives)\
+:warning: In process: ZEROTRACE - Powerful Free & Premium Discord Multitool (Python, Developers: Sunzer, DarkAI)\
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Other links
+[FakeCrime](https://fakecrime.bio/sunzer) | [LolzTeam](https://lolz.live/sunzer) | Own Discord Server (Soon) | ZeroTrace Discord Server (Soon)
+
+<sub> ohwow i made a winlocker im a mr robot fsociety helloworld("print") </sub>
